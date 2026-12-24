@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <!-- Deep Nile Blue Luxury Gradient -->
+    <linearGradient id="nileBg" x1="14" y1="8" x2="114" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E5B9A"/>
+      <stop offset="48%" stop-color="#0E3460"/>
+      <stop offset="100%" stop-color="#071B36"/>
+    </linearGradient>
+
+    <!-- Brushed Silver Rim Gradient -->
+    <linearGradient id="silverRim" x1="18" y1="12" x2="110" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#CBD5E1" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#64748B" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <!-- Platinum Silver Emblem Gradient -->
+    <linearGradient id="silverEmblem" x1="40" y1="24" x2="88" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+
+    <!-- Flowing Nile Wave Gradient -->
+    <linearGradient id="nileWavePrimary" x1="22" y1="76" x2="106" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.35"/>
+      <stop offset="45%" stop-color="#F1F5F9" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="nileWaveSecondary" x1="26" y1="88" x2="102" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.2"/>
+      <stop offset="55%" stop-color="#E2E8F0" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <!-- Soft Inner Highlight -->
+    <radialGradient id="topGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(46 28) rotate(52) scale(72 64)">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Clip inside chat bubble -->
+    <clipPath id="bubbleClip">
+      <path d="M64 14C34.2 14 14 33.4 14 59.5C14 72.1 18.8 83.2 26.8 91.1C27.9 92.2 28.4 93.8 27.9 95.3L22.6 111.2C22 113.1 23.9 114.8 25.7 114L44.2 106.2C45.3 105.7 46.6 105.6 47.8 105.9C53 107.2 58.4 107.8 64 107.8C93.8 107.8 114 88.4 114 60.9C114 33.4 93.8 14 64 14Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Modern Chat Bubble Silhouette -->
+  <path
+    d="M64 14C34.2 14 14 33.4 14 59.5C14 72.1 18.8 83.2 26.8 91.1C27.9 92.2 28.4 93.8 27.9 95.3L22.6 111.2C22 113.1 23.9 114.8 25.7 114L44.2 106.2C45.3 105.7 46.6 105.6 47.8 105.9C53 107.2 58.4 107.8 64 107.8C93.8 107.8 114 88.4 114 60.9C114 33.4 93.8 14 64 14Z"
+    fill="url(#nileBg)"
+    stroke="url(#silverRim)"
+    stroke-width="2.5"
+  />
+
+  <!-- Soft Ambient Specular Glow inside Bubble -->
+  <g clip-path="url(#bubbleClip)">
+    <rect x="10" y="10" width="108" height="108" fill="url(#topGlow)"/>
+
+    <!-- Flowing Nile Wave Motif (Lower Curve) -->
+    <path
+      d="M12 84.5C28 76.5 42 76.5 56 83.5C70 90.5 85 90.5 116 77.5"
+      stroke="url(#nileWavePrimary)"
+      stroke-width="4.2"
+      stroke-linecap="round"
+    />
+    <path
+      d="M16 95.5C32 88.5 47 88.8 61 95.2C75 101.6 90 100.5 116 89.2"
+      stroke="url(#nileWaveSecondary)"
+      stroke-width="2.6"
+      stroke-linecap="round"
+    />
+  </g>
+
+  <!-- Minimalist Privacy Shield + Lock Emblem -->
+  <path
+    d="M64 28.5L83.5 36.2V50.4C83.5 62.6 75.2 72.9 64 76.6C52.8 72.9 44.5 62.6 44.5 50.4V36.2L64 28.5Z"
+    fill="url(#silverEmblem)"
+    fill-opacity="0.14"
+    stroke="url(#silverEmblem)"
+    stroke-width="2.8"
+    stroke-linejoin="round"
+  />
+
+  <!-- Lock Shackle & Core inside Shield -->
+  <path
+    d="M58.5 49.5V45.8C58.5 42.8 60.96 40.3 64 40.3C67.04 40.3 69.5 42.8 69.5 45.8V49.5"
+    stroke="url(#silverEmblem)"
+    stroke-width="2.6"
+    stroke-linecap="round"
+  />
+  <rect
+    x="55.5"
+    y="49.5"
+    width="17"
+    height="13.5"
+    rx="3.8"
+    fill="url(#silverEmblem)"
+  />
+  <circle cx="64" cy="55.2" r="2" fill="#0B2545"/>
+  <path d="M64 56.6V59.6" stroke="#0B2545" stroke-width="1.9" stroke-linecap="round"/>
+</svg>
